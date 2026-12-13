@@ -1,9 +1,9 @@
 {
   "generated_at": "2026-12-12",
-  "exported_at": "2026-12-12T23:40:02Z",
+  "exported_at": "2026-12-13T00:18:48Z",
   "period_days": 7,
   "summary": {
-    "total_hours": 2.4,
+    "total_hours": 2.5,
     "days_active": 4,
     "streak_days": 3
   },
@@ -22,7 +22,7 @@
     },
     {
       "date": "2026-12-12",
-      "hours": 0.76
+      "hours": 0.77
     }
   ]
 }
