@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="494" viewBox="0 0 1200 494" role="img" aria-labelledby="title desc">
 <title id="title">December in code</title>
-<desc id="desc">25.5 hours coded in the last 30 days, 21 active days, current streak 3 days.</desc>
+<desc id="desc">26 hours coded in the last 30 days, 21 active days, current streak 3 days.</desc>
 <rect width="1200" height="494" fill="#0d1117"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" fill="#f0f6fc">
 <text x="48" y="54" font-size="26" font-weight="700">December in code</text>
@@ -92,16 +92,16 @@
 <rect x="156" y="372" width="98" height="52" rx="6" fill="#2a5238"/>
 <text x="166" y="392" font-size="13" fill="#ffffff">29</text>
 <text x="244" y="413" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">46m</text>
-<rect x="264" y="372" width="98" height="52" rx="6" fill="#2a5238"/>
+<rect x="264" y="372" width="98" height="52" rx="6" fill="#30703e"/>
 <text x="274" y="392" font-size="13" fill="#ffffff">30</text>
-<text x="352" y="413" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">53m</text>
+<text x="352" y="413" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">1h 17m</text>
 <rect x="372" y="372" width="98" height="52" rx="6" fill="none" stroke="#21262d"/>
 <text x="382" y="392" font-size="13" fill="#8b949e">31</text>
 <rect x="480" y="372" width="98" height="52" rx="6" fill="none" stroke="#21262d"/>
 <rect x="588" y="372" width="98" height="52" rx="6" fill="none" stroke="#21262d"/>
 <rect x="696" y="372" width="98" height="52" rx="6" fill="none" stroke="#21262d"/>
 <text x="850" y="128" font-size="12" font-weight="600" letter-spacing="1" fill="#8b949e">HOURS</text>
-<text x="850" y="158" font-size="26" font-weight="700">25.5h</text>
+<text x="850" y="158" font-size="26" font-weight="700">26h</text>
 <text x="850" y="190" font-size="12" font-weight="600" letter-spacing="1" fill="#8b949e">ACTIVE DAYS</text>
 <text x="850" y="220" font-size="26" font-weight="700">21/30</text>
 <text x="850" y="252" font-size="12" font-weight="600" letter-spacing="1" fill="#8b949e">BEST DAY</text>
