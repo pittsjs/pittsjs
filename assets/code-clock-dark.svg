@@ -1,45 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
-<title id="title">This week in code</title>
-<desc id="desc">6.4 hours coded this week across 7 active days with a 15 day streak. Includes daily coding activity.</desc>
-<rect width="1200" height="500" fill="#0d1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="494" viewBox="0 0 1200 494" role="img" aria-labelledby="title desc">
+<title id="title">December in code</title>
+<desc id="desc">25.5 hours coded in the last 30 days, 21 active days, current streak 3 days.</desc>
+<rect width="1200" height="494" fill="#0d1117"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" fill="#f0f6fc">
-<text x="48" y="54" font-size="26" font-weight="700">This week in code</text>
-<text x="1152" y="54" text-anchor="end" font-size="14" fill="#8b949e">Updated Dec 30, 2026 at 11:27 AM EST</text>
-<line x1="48" y1="78" x2="1152" y2="78" stroke="#30363d"/>
-<text x="48" y="113" font-size="12" font-weight="600" fill="#8b949e" letter-spacing="1">HOURS</text>
-<text x="48" y="151" font-size="29" font-weight="700">6.4h</text>
-<text x="416" y="113" font-size="12" font-weight="600" fill="#8b949e" letter-spacing="1">ACTIVE DAYS</text>
-<text x="416" y="151" font-size="29" font-weight="700">7/7</text>
-<text x="784" y="113" font-size="12" font-weight="600" fill="#8b949e" letter-spacing="1">STREAK</text>
-<text x="784" y="151" font-size="29" font-weight="700">15 days</text>
-<line x1="392" y1="99" x2="392" y2="154" stroke="#30363d"/>
-<line x1="760" y1="99" x2="760" y2="154" stroke="#30363d"/>
-<text x="48" y="202" font-size="15" font-weight="600" fill="#8b949e">DAILY ACTIVITY</text>
-<line x1="48" y1="230" x2="1152" y2="230" stroke="#21262d" stroke-width="1"/>
-<line x1="48" y1="302" x2="1152" y2="302" stroke="#21262d" stroke-width="1"/>
-<line x1="48" y1="374" x2="1152" y2="374" stroke="#21262d" stroke-width="1"/>
-<rect x="112" y="391.0" width="88" height="13.0" rx="4" fill="#58a6ff"/>
-<text x="156.0" y="382.0" text-anchor="middle" font-size="13" font-weight="600">10m</text>
-<text x="156.0" y="429" text-anchor="middle" font-size="13" fill="#8b949e">Thu</text>
-<rect x="260" y="293.0" width="88" height="111.0" rx="4" fill="#58a6ff"/>
-<text x="304.0" y="284.0" text-anchor="middle" font-size="13" font-weight="600">1h 22m</text>
-<text x="304.0" y="429" text-anchor="middle" font-size="13" fill="#8b949e">Fri</text>
-<rect x="408" y="327.8" width="88" height="76.2" rx="4" fill="#58a6ff"/>
-<text x="452.0" y="318.8" text-anchor="middle" font-size="13" font-weight="600">56m</text>
-<text x="452.0" y="429" text-anchor="middle" font-size="13" fill="#8b949e">Sat</text>
-<rect x="556" y="330.2" width="88" height="73.8" rx="4" fill="#58a6ff"/>
-<text x="600.0" y="321.2" text-anchor="middle" font-size="13" font-weight="600">55m</text>
-<text x="600.0" y="429" text-anchor="middle" font-size="13" fill="#8b949e">Sun</text>
-<rect x="704" y="250.0" width="88" height="154.0" rx="4" fill="#58a6ff"/>
-<text x="748.0" y="241.0" text-anchor="middle" font-size="13" font-weight="600">1h 54m</text>
-<text x="748.0" y="429" text-anchor="middle" font-size="13" fill="#8b949e">Mon</text>
-<rect x="852" y="335.9" width="88" height="68.1" rx="4" fill="#58a6ff"/>
-<text x="896.0" y="326.9" text-anchor="middle" font-size="13" font-weight="600">50m</text>
-<text x="896.0" y="429" text-anchor="middle" font-size="13" fill="#8b949e">Tue</text>
-<rect x="1000" y="378.9" width="88" height="25.1" rx="4" fill="#58a6ff"/>
-<text x="1044.0" y="369.9" text-anchor="middle" font-size="13" font-weight="600">19m</text>
-<text x="1044.0" y="429" text-anchor="middle" font-size="13" fill="#8b949e">Wed</text>
-<line x1="48" y1="458" x2="1152" y2="458" stroke="#30363d"/>
-<text x="1152" y="486" text-anchor="end" font-size="13" fill="#8b949e">Powered by code-clock</text>
-</g>
-</svg>
+<text x="48" y="54" font-size="26" font-weight="700">December in code</text>
+<text x="1152" y="54" text-anchor="end" font-size="14" fill="#8b949e">Dec 1 to Dec 30</text>
+<path d="M48 78H1152" stroke="#30363d"/>
+<text x="97" y="110" text-anchor="middle" font-size="13" font-weight="600" fill="#8b949e">Mon</text>
+<text x="205" y="110" text-anchor="middle" font-size="13" font-weight="600" fill="#8b949e">Tue</text>
+<text x="313" y="110" text-anchor="middle" font-size="13" font-weight="600" fill="#8b949e">Wed</text>
+<text x="421" y="110" text-anchor="middle" font-size="13" font-weight="600" fill="#8b949e">Thu</text>
+<text x="529" y="110" text-anchor="middle" font-size="13" font-weight="600" fill="#8b949e">Fri</text>
+<text x="637" y="110" text-anchor="middle" font-size="13" font-weight="600" fill="#8b949e">Sat</text>
+<text x="745" y="110" text-anchor="middle" font-size="13" font-weight="600" fill="#8b949e">Sun</text>
+<rect x="48" y="124" width="98" height="52" rx="6" fill="none" stroke="#21262d"/>
+<rect x="156" y="124" width="98" height="52" rx="6" fill="#2a5238"/>
+<text x="166" y="144" font-size="13" fill="#ffffff">Dec 1</text>
+<text x="244" y="165" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">2m</text>
+<rect x="264" y="124" width="98" height="52" rx="6" fill="#21262d"/>
+<text x="274" y="144" font-size="13" fill="#8b949e">2</text>
+<rect x="372" y="124" width="98" height="52" rx="6" fill="#21262d"/>
+<text x="382" y="144" font-size="13" fill="#8b949e">3</text>
+<rect x="480" y="124" width="98" height="52" rx="6" fill="#21262d"/>
+<text x="490" y="144" font-size="13" fill="#8b949e">4</text>
+<rect x="588" y="124" width="98" height="52" rx="6" fill="#21262d"/>
+<text x="598" y="144" font-size="13" fill="#8b949e">5</text>
+<rect x="696" y="124" width="98" height="52" rx="6" fill="#21262d"/>
+<text x="706" y="144" font-size="13" fill="#8b949e">6</text>
+<rect x="48" y="186" width="98" height="52" rx="6" fill="#2a5238"/>
+<text x="58" y="206" font-size="13" fill="#ffffff">7</text>
+<text x="136" y="227" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">2m</text>
+<rect x="156" y="186" width="98" height="52" rx="6" fill="#21262d"/>
+<text x="166" y="206" font-size="13" fill="#8b949e">8</text>
+<rect x="264" y="186" width="98" height="52" rx="6" fill="#21262d"/>
+<text x="274" y="206" font-size="13" fill="#8b949e">9</text>
+<rect x="372" y="186" width="98" height="52" rx="6" fill="#2a5238"/>
+<text x="382" y="206" font-size="13" fill="#ffffff">10</text>
+<text x="460" y="227" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">1m</text>
+<rect x="480" y="186" width="98" height="52" rx="6" fill="#30703e"/>
+<text x="490" y="206" font-size="13" fill="#ffffff">11</text>
+<text x="568" y="227" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">1h 39m</text>
+<rect x="588" y="186" width="98" height="52" rx="6" fill="#389447"/>
+<text x="598" y="206" font-size="13" fill="#ffffff">12</text>
+<text x="676" y="227" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">2h 08m</text>
+<rect x="696" y="186" width="98" height="52" rx="6" fill="#2a5238"/>
+<text x="706" y="206" font-size="13" fill="#ffffff">13</text>
+<text x="784" y="227" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">50m</text>
+<rect x="48" y="248" width="98" height="52" rx="6" fill="#30703e"/>
+<text x="58" y="268" font-size="13" fill="#ffffff">14</text>
+<text x="136" y="289" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">1h 00m</text>
+<rect x="156" y="248" width="98" height="52" rx="6" fill="#21262d"/>
+<text x="166" y="268" font-size="13" fill="#8b949e">15</text>
+<rect x="264" y="248" width="98" height="52" rx="6" fill="#389447"/>
+<text x="274" y="268" font-size="13" fill="#ffffff">16</text>
+<text x="352" y="289" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">3h 10m</text>
+<rect x="372" y="248" width="98" height="52" rx="6" fill="#389447"/>
+<text x="382" y="268" font-size="13" fill="#ffffff">17</text>
+<text x="460" y="289" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">2h 37m</text>
+<rect x="480" y="248" width="98" height="52" rx="6" fill="#30703e"/>
+<text x="490" y="268" font-size="13" fill="#ffffff">18</text>
+<text x="568" y="289" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">1h 38m</text>
+<rect x="588" y="248" width="98" height="52" rx="6" fill="#2a5238"/>
+<text x="598" y="268" font-size="13" fill="#ffffff">19</text>
+<text x="676" y="289" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">38m</text>
+<rect x="696" y="248" width="98" height="52" rx="6" fill="#389447"/>
+<text x="706" y="268" font-size="13" fill="#ffffff">20</text>
+<text x="784" y="289" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">2h 47m</text>
+<rect x="48" y="310" width="98" height="52" rx="6" fill="#389447"/>
+<text x="58" y="330" font-size="13" fill="#ffffff">21</text>
+<text x="136" y="351" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">2h 39m</text>
+<rect x="156" y="310" width="98" height="52" rx="6" fill="#2a5238"/>
+<text x="166" y="330" font-size="13" fill="#ffffff">22</text>
+<text x="244" y="351" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">10m</text>
+<rect x="264" y="310" width="98" height="52" rx="6" fill="#2a5238"/>
+<text x="274" y="330" font-size="13" fill="#ffffff">23</text>
+<text x="352" y="351" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">29m</text>
+<rect x="372" y="310" width="98" height="52" rx="6" fill="#2a5238"/>
+<text x="382" y="330" font-size="13" fill="#ffffff">24</text>
+<text x="460" y="351" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">10m</text>
+<rect x="480" y="310" width="98" height="52" rx="6" fill="#30703e"/>
+<text x="490" y="330" font-size="13" fill="#ffffff">25</text>
+<text x="568" y="351" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">1h 23m</text>
+<rect x="588" y="310" width="98" height="52" rx="6" fill="#2a5238"/>
+<text x="598" y="330" font-size="13" fill="#ffffff">26</text>
+<text x="676" y="351" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">46m</text>
+<rect x="696" y="310" width="98" height="52" rx="6" fill="#21262d"/>
+<text x="706" y="330" font-size="13" fill="#8b949e">27</text>
+<rect x="48" y="372" width="98" height="52" rx="6" fill="#30703e"/>
+<text x="58" y="392" font-size="13" fill="#ffffff">28</text>
+<text x="136" y="413" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">1h 47m</text>
+<rect x="156" y="372" width="98" height="52" rx="6" fill="#2a5238"/>
+<text x="166" y="392" font-size="13" fill="#ffffff">29</text>
+<text x="244" y="413" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">46m</text>
+<rect x="264" y="372" width="98" height="52" rx="6" fill="#2a5238"/>
+<text x="274" y="392" font-size="13" fill="#ffffff">30</text>
+<text x="352" y="413" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">53m</text>
+<rect x="372" y="372" width="98" height="52" rx="6" fill="none" stroke="#21262d"/>
+<text x="382" y="392" font-size="13" fill="#8b949e">31</text>
+<rect x="480" y="372" width="98" height="52" rx="6" fill="none" stroke="#21262d"/>
+<rect x="588" y="372" width="98" height="52" rx="6" fill="none" stroke="#21262d"/>
+<rect x="696" y="372" width="98" height="52" rx="6" fill="none" stroke="#21262d"/>
+<text x="850" y="128" font-size="12" font-weight="600" letter-spacing="1" fill="#8b949e">HOURS</text>
+<text x="850" y="158" font-size="26" font-weight="700">25.5h</text>
+<text x="850" y="190" font-size="12" font-weight="600" letter-spacing="1" fill="#8b949e">ACTIVE DAYS</text>
+<text x="850" y="220" font-size="26" font-weight="700">21/30</text>
+<text x="850" y="252" font-size="12" font-weight="600" letter-spacing="1" fill="#8b949e">BEST DAY</text>
+<text x="850" y="282" font-size="26" font-weight="700">3h 10m</text>
+<text x="850" y="314" font-size="12" font-weight="600" letter-spacing="1" fill="#8b949e">CURRENT STREAK</text>
+<text x="850" y="344" font-size="26" font-weight="700">3 days</text>
+<rect x="48" y="448" width="18" height="18" rx="4" fill="#21262d"/>
+<text x="74" y="462" font-size="13" fill="#8b949e">none</text>
+<rect x="172" y="448" width="18" height="18" rx="4" fill="#2a5238"/>
+<text x="198" y="462" font-size="13" fill="#8b949e">under 1h</text>
+<rect x="296" y="448" width="18" height="18" rx="4" fill="#30703e"/>
+<text x="322" y="462" font-size="13" fill="#8b949e">1 to 2h</text>
+<rect x="420" y="448" width="18" height="18" rx="4" fill="#389447"/>
+<text x="446" y="462" font-size="13" fill="#8b949e">2 to 4h</text>
+<rect x="544" y="448" width="18" height="18" rx="4" fill="#3fb950"/>
+<text x="570" y="462" font-size="13" fill="#8b949e">4h or more</text>
+</g></svg>
