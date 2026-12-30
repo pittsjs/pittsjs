@@ -1,0 +1,30 @@
+name: Code Clock
+
+on:
+  repository_dispatch:
+    types: [code-clock-update]
+
+concurrency:
+  group: code-clock
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Start from the newest commit, even if this run had to wait.
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Check the data and draw the graphic
+        run: python3 .github/scripts/code_clock.py "$GITHUB_EVENT_PATH"
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/code-clock.json assets/code-clock-dark.svg assets/code-clock-light.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "v1.1.0: refresh coding hours"
+          git push
