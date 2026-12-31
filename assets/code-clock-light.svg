@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="494" viewBox="0 0 1200 494" role="img" aria-labelledby="title desc">
 <title id="title">December in code</title>
-<desc id="desc">27.3 hours coded in the last 30 days, 21 active days, current streak 3 days.</desc>
+<desc id="desc">29.4 hours coded in the last 31 days, 22 active days, current streak 4 days.</desc>
 <rect width="1200" height="494" fill="#ffffff"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" fill="#1f2328">
 <text x="48" y="54" font-size="26" font-weight="700">December in code</text>
-<text x="1152" y="54" text-anchor="end" font-size="14" fill="#656d76">Dec 1 to Dec 30</text>
+<text x="1152" y="54" text-anchor="end" font-size="14" fill="#656d76">Dec 1 to Dec 31</text>
 <path d="M48 78H1152" stroke="#d0d7de"/>
 <text x="97" y="110" text-anchor="middle" font-size="13" font-weight="600" fill="#656d76">Mon</text>
 <text x="205" y="110" text-anchor="middle" font-size="13" font-weight="600" fill="#656d76">Tue</text>
@@ -94,20 +94,21 @@
 <text x="244" y="413" text-anchor="end" font-size="15" font-weight="700" fill="#0d1117">46m</text>
 <rect x="264" y="372" width="98" height="52" rx="6" fill="#4a9762"/>
 <text x="274" y="392" font-size="13" fill="#ffffff">30</text>
-<text x="352" y="413" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">2h 35m</text>
-<rect x="372" y="372" width="98" height="52" rx="6" fill="none" stroke="#d8dee4"/>
-<text x="382" y="392" font-size="13" fill="#656d76">31</text>
+<text x="352" y="413" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">3h 43m</text>
+<rect x="372" y="372" width="98" height="52" rx="6" fill="#79ae8e"/>
+<text x="382" y="392" font-size="13" fill="#0d1117">31</text>
+<text x="460" y="413" text-anchor="end" font-size="15" font-weight="700" fill="#0d1117">1h 01m</text>
 <rect x="480" y="372" width="98" height="52" rx="6" fill="none" stroke="#d8dee4"/>
 <rect x="588" y="372" width="98" height="52" rx="6" fill="none" stroke="#d8dee4"/>
 <rect x="696" y="372" width="98" height="52" rx="6" fill="none" stroke="#d8dee4"/>
 <text x="850" y="128" font-size="12" font-weight="600" letter-spacing="1" fill="#656d76">HOURS</text>
-<text x="850" y="158" font-size="26" font-weight="700">27.3h</text>
+<text x="850" y="158" font-size="26" font-weight="700">29.4h</text>
 <text x="850" y="190" font-size="12" font-weight="600" letter-spacing="1" fill="#656d76">ACTIVE DAYS</text>
-<text x="850" y="220" font-size="26" font-weight="700">21/30</text>
+<text x="850" y="220" font-size="26" font-weight="700">22/31</text>
 <text x="850" y="252" font-size="12" font-weight="600" letter-spacing="1" fill="#656d76">BEST DAY</text>
-<text x="850" y="282" font-size="26" font-weight="700">3h 10m</text>
+<text x="850" y="282" font-size="26" font-weight="700">3h 43m</text>
 <text x="850" y="314" font-size="12" font-weight="600" letter-spacing="1" fill="#656d76">CURRENT STREAK</text>
-<text x="850" y="344" font-size="26" font-weight="700">3 days</text>
+<text x="850" y="344" font-size="26" font-weight="700">4 days</text>
 <rect x="48" y="448" width="18" height="18" rx="4" fill="#d8dee4"/>
 <text x="74" y="462" font-size="13" fill="#656d76">none</text>
 <rect x="172" y="448" width="18" height="18" rx="4" fill="#9fc1b0"/>

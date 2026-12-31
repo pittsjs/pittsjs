@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30",
-  "exported_at": "2026-12-30T20:30:05-05:00",
-  "period_days": 30,
+  "generated_at": "2026-12-31",
+  "exported_at": "2026-12-31T08:35:59-05:00",
+  "period_days": 31,
   "style": {
     "layout": "calendar",
     "color": "green",
     "span": "month"
   },
   "summary": {
-    "total_hours": 27.3,
-    "days_active": 21,
-    "streak_days": 3
+    "total_hours": 29.4,
+    "days_active": 22,
+    "streak_days": 4
   },
   "daily": [
     {
@@ -95,7 +95,11 @@
     },
     {
       "date": "2026-12-30",
-      "hours": 2.59
+      "hours": 3.72
+    },
+    {
+      "date": "2026-12-31",
+      "hours": 1.02
     }
   ]
 }
